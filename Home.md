@@ -1,0 +1,1 @@
+Welcome to the Spot-It wiki! We are a team of 3 students from KWK 2022. Spot-It is a free iOS application providing access to medical information, shelters, and clinics for female, non-binary, and LGBTQ+ individuals in the Washington D.C. area. We are in the process of publishing our app to the App Store. 
